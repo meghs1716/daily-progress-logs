@@ -11,3 +11,7 @@ Day 2(2026-11-27): Brushed up fundamentals on Agents
 Day 3(2026-11-28): Learnt architecture of ReAct Agents
 
 
+Day 4(2026-11-29): Practised ReAct framework with codes
+
+
+
