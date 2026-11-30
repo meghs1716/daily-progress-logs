@@ -14,4 +14,6 @@ Day 3(2026-11-28): Learnt architecture of ReAct Agents
 Day 4(2026-11-29): Practised ReAct framework with codes
 
 
+Day 5(2026-11-30): experimented with ReAct Codes
+
 
