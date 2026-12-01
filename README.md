@@ -17,3 +17,6 @@ Day 4(2026-11-29): Practised ReAct framework with codes
 Day 5(2026-11-30): experimented with ReAct Codes
 
 
+Day 6(2026-12-01): experiment with ReAct projects
+
+
