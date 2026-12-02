@@ -20,3 +20,6 @@ Day 5(2026-11-30): experimented with ReAct Codes
 Day 6(2026-12-01): experiment with ReAct projects
 
 
+Day 7(2026-12-02): checkpointers and threads
+
+
