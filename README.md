@@ -23,6 +23,6 @@ Day 6(2026-12-01): experiment with ReAct projects
 Day 7(2026-12-02): checkpointers and threads
 
 
-Day 8(2026-12-03) : checkpointers and threads
+Day 8(2026-12-04) : checkpointers and threads
 
 
