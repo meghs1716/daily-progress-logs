@@ -26,3 +26,6 @@ Day 7(2026-12-02): checkpointers and threads
 Day 8(2026-12-04) : checkpointers and threads
 
 
+Day 9(2026-12-05): Pydantic and structured responses
+
+
