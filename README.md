@@ -28,4 +28,6 @@ Day 8(2026-12-04) : checkpointers and threads
 
 Day 9(2026-12-05): Pydantic and structured responses
 
+Day 10(2026-12-06): Basic system design concepts for my chatbot project
+
 
