@@ -38,6 +38,9 @@ Day 11(2026-12-07): architecture and system design concepts of that project
 Day 12(2026-12-08): fundamentals of RAG
 
 
+Day 13(2026-12-09): RAG: chunking,retrival
+
+
 
 
 
