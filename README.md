@@ -41,6 +41,9 @@ Day 12(2026-12-08): fundamentals of RAG
 Day 13(2026-12-09): RAG: chunking,retrival
 
 
+Day 14(2026-12-10): rag implementation
+
+
 
 
 
