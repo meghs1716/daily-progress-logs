@@ -44,6 +44,8 @@ Day 13(2026-12-09): RAG: chunking,retrival
 Day 14(2026-12-10): rag implementation
 
 
+Day 15(2026-12-11): prompt engineering
+
 
 
 
