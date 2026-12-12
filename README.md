@@ -47,5 +47,8 @@ Day 14(2026-12-10): rag implementation
 Day 15(2026-12-11): prompt engineering
 
 
+Day 16(2026-12-12): communication skills
+
+
 
 
