@@ -54,3 +54,5 @@ Day 17(2026-12-13): communication and english
 
 
 
+Day 18(2026-12-14): rest
+
