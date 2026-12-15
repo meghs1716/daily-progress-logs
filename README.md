@@ -56,3 +56,6 @@ Day 17(2026-12-13): communication and english
 
 Day 18(2026-12-14): rest
 
+
+Day 19(2026-12-15): planned ahead of curriculam
+
