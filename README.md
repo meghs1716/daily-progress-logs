@@ -59,3 +59,5 @@ Day 18(2026-12-14): rest
 
 Day 19(2026-12-15): planned ahead of curriculam
 
+
+Day 20(2026-12-16): evals
