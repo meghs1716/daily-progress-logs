@@ -61,3 +61,6 @@ Day 19(2026-12-15): planned ahead of curriculam
 
 
 Day 20(2026-12-16): evals
+
+
+Day 21(2026-12-17): evals
