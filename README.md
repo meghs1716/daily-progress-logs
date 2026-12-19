@@ -67,3 +67,10 @@ Day 21(2026-12-17): evals
 
 
 Day 22(2026-12-18): theory on  Plan and execute agent framework
+
+
+Day 23(2026-12-19): Plan and execute agent framework
+
+
+
+
