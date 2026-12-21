@@ -75,5 +75,5 @@ Day 23(2026-12-19): Plan and execute agent framework
 Day 24(2026-12-20): Worked on project
 
 
-
+Day 25(2026-12-21): Human In The Loop
 
