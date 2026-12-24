@@ -79,3 +79,6 @@ Day 25(2026-12-21): Human In The Loop
 
 
 Day 26(2026-12-23): IT ops agent  project
+
+
+Day 27(2026-12-24): Worked on IT ops agent project
