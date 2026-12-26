@@ -85,3 +85,6 @@ Day 27(2026-12-24): Worked on IT ops agent project
 
 
 Day 28(2026-12-25): interview preparation 
+
+
+Day 29(2026-12-26): resume preparation 
