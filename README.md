@@ -88,3 +88,6 @@ Day 28(2026-12-25): interview preparation
 
 
 Day 29(2026-12-30): added evaluation in my IT Operations project
+
+
+Day 30(2026-12-31): evaluating the agent 
