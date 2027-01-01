@@ -91,3 +91,6 @@ Day 29(2026-12-30): added evaluation in my IT Operations project
 
 
 Day 30(2026-12-31): evaluating the agent 
+
+
+Day 31(2027-01-01): EVALUATING SOME MORE
